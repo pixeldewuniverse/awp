@@ -27,7 +27,8 @@ lib/site.ts          konten & kontak terpusat
 
 ## Sebelum go-live
 
-- [ ] Isi kontak resmi di `lib/site.ts` (email, telepon, WhatsApp, alamat) — saat ini placeholder.
+- [x] Kontak resmi di `lib/site.ts` (email, WhatsApp, alamat).
+- [x] Domain: https://awpersada.com
 - [ ] Opsional: ganti SVG di `public/brand/` dengan file master dari desainer (saat ini diekstrak dari PDF "Logo AWP All").
 - [ ] Tambahkan foto hasil sesi foto/video company profile.
 - [ ] (Opsional) Sambungkan formulir kontak ke API route / Supabase.

@@ -67,7 +67,7 @@ export function Contact() {
               </dd>
             </div>
             <div>
-              <dt className="text-xs font-semibold uppercase tracking-eyebrow text-muted">Telepon / WhatsApp</dt>
+              <dt className="text-xs font-semibold uppercase tracking-eyebrow text-muted">WhatsApp</dt>
               <dd className="mt-1">
                 <a href={`https://wa.me/${site.contact.whatsapp}`} className="font-medium text-primary-600 hover:underline">
                   {site.contact.phone}
@@ -76,7 +76,17 @@ export function Contact() {
             </div>
             <div>
               <dt className="text-xs font-semibold uppercase tracking-eyebrow text-muted">Lokasi</dt>
-              <dd className="mt-1 font-medium text-ink">{site.contact.address}</dd>
+              <dd className="mt-1 max-w-sm">
+                <address className="not-italic font-medium leading-relaxed text-ink">{site.contact.address}</address>
+                <a
+                  href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(site.contact.address)}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-2 inline-block text-sm font-medium text-primary-600 hover:underline"
+                >
+                  Buka di Google Maps →
+                </a>
+              </dd>
             </div>
           </dl>
         </div>

@@ -24,9 +24,17 @@ export function Footer() {
         </nav>
         <div className="text-sm">
           <p className="text-xs font-semibold uppercase tracking-eyebrow text-white/50">Kontak</p>
-          <p className="mt-4">{site.contact.email}</p>
-          <p className="mt-1">{site.contact.phone}</p>
-          <p className="mt-1">{site.contact.address}</p>
+          <p className="mt-4">
+            <a href={`mailto:${site.contact.email}`} className="hover:text-white">
+              {site.contact.email}
+            </a>
+          </p>
+          <p className="mt-1">
+            <a href={`https://wa.me/${site.contact.whatsapp}`} className="hover:text-white">
+              {site.contact.phone}
+            </a>
+          </p>
+          <address className="mt-3 max-w-xs not-italic leading-relaxed">{site.contact.address}</address>
         </div>
       </div>
       <div className="border-t border-white/10">
