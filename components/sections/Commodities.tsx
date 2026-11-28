@@ -21,7 +21,8 @@ export function Commodities() {
     <Section
       id="komoditas"
       eyebrow="Komoditas"
-      title="Yang kami tangani hari ini, dan yang sedang kami siapkan."
+      title="Komoditas yang kami tangani hari ini, dan yang sedang kami siapkan."
+      intro="Bagian dari lini Perdagangan Energi — bahan baku untuk industri bioenergi dan oleokimia."
     >
       <div className="grid gap-6 lg:grid-cols-5">
         <Card padding="lg" className="lg:col-span-3">
@@ -53,7 +54,7 @@ export function Commodities() {
           <p className="mt-6 text-sm font-semibold text-ink">Penggunaan umum</p>
           <ul className="mt-2 grid gap-2 sm:grid-cols-3">
             {uses.map((u) => (
-              <li key={u} className="rounded-sm bg-primary-50 px-3 py-2 text-sm text-primary-700">
+              <li key={u} className="rounded bg-primary-50 px-3 py-2 text-sm text-primary-700">
                 {u}
               </li>
             ))}

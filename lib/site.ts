@@ -1,12 +1,12 @@
 /**
  * Konten & kontak terpusat. Nilai bertanda TODO wajib diisi data resmi AWP
- * sebelum go-live.
+ * sebelum go-live. Teks profil mengikuti Brand Identity AWP Group.
  */
 export const site = {
   name: 'AWP Group',
-  tagline: 'Perdagangan & pengolahan hasil sawit',
+  tagline: 'Building Value, Shaping Tomorrow',
   description:
-    'AWP Group adalah perusahaan induk di sektor kelapa sawit: perdagangan High Acid CPO (HACPO) dan pengembangan pabrik kelapa sawit (PKS) mini.',
+    'AWP Group adalah perusahaan induk terdiversifikasi yang membangun dan mengembangkan bisnis lintas industri, dengan fokus pada perdagangan energi, energi hijau, logistik, dan layanan energi.',
   contact: {
     email: 'kontak@awpgroup.example', // TODO: ganti dengan email resmi
     phone: '+62 800 0000 0000', // TODO: ganti dengan nomor resmi
@@ -15,9 +15,9 @@ export const site = {
   },
   nav: [
     { label: 'Tentang', href: '#tentang' },
-    { label: 'Empat Pilar', href: '#pilar' },
+    { label: 'Bisnis', href: '#bisnis' },
     { label: 'Komoditas', href: '#komoditas' },
-    { label: 'Proses', href: '#proses' },
+    { label: 'Nilai', href: '#nilai' },
     { label: 'Kontak', href: '#kontak' },
   ],
 } as const

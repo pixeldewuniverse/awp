@@ -1,25 +1,48 @@
+/* eslint-disable @next/next/no-img-element -- logo SVG statis, tidak perlu optimasi next/image */
+
 /**
- * Logo sementara berbasis konsep "Four Pillars" — empat pilar vertikal
- * dengan ketinggian naik. Ganti dengan file logo final dari brand guideline.
+ * Logo resmi AWP Group (diekstrak sebagai vektor dari "Logo AWP All").
+ * Varian di /public/brand:
+ *  - horizontal-white(.svg | -tagline.svg) → latar gelap
+ *  - horizontal-solid-tagline / horizontal-color-tagline → latar terang
+ *  - symbol-color / symbol-white → simbol saja
  */
-export function LogoMark({ className = 'h-8 w-8', accent = true }: { className?: string; accent?: boolean }) {
-  return (
-    <svg viewBox="0 0 32 32" className={className} aria-hidden="true">
-      <rect x="3" y="14" width="5" height="15" rx="1" fill="currentColor" />
-      <rect x="10" y="10" width="5" height="19" rx="1" fill="currentColor" />
-      <rect x="17" y="6" width="5" height="23" rx="1" fill="currentColor" />
-      <rect x="24" y="2" width="5" height="27" rx="1" className={accent ? 'fill-secondary-500' : ''} fill="currentColor" />
-    </svg>
-  )
+type Variant =
+  | 'horizontal-white'
+  | 'horizontal-white-tagline'
+  | 'horizontal-solid-tagline'
+  | 'horizontal-color-tagline'
+  | 'symbol-color'
+  | 'symbol-white'
+
+const ratio: Record<Variant, number> = {
+  'horizontal-white': 440 / 111,
+  'horizontal-white-tagline': 440 / 123,
+  'horizontal-solid-tagline': 440 / 123,
+  'horizontal-color-tagline': 449 / 131,
+  'symbol-color': 1,
+  'symbol-white': 1,
 }
 
-export function Logo({ light = false }: { light?: boolean }) {
+export function Logo({
+  variant = 'horizontal-white',
+  height = 36,
+  className = '',
+  decorative = false,
+}: {
+  variant?: Variant
+  height?: number
+  className?: string
+  decorative?: boolean
+}) {
   return (
-    <span className={`inline-flex items-center gap-2.5 ${light ? 'text-white' : 'text-primary-700'}`}>
-      <LogoMark />
-      <span className="font-heading text-xl font-semibold tracking-tight">
-        AWP <span className="font-body text-sm font-medium uppercase tracking-eyebrow opacity-70">Group</span>
-      </span>
-    </span>
+    <img
+      src={`/brand/${variant}.svg`}
+      alt={decorative ? '' : 'AWP Group'}
+      height={height}
+      width={Math.round(height * ratio[variant])}
+      className={`w-auto ${className}`}
+      style={{ height }}
+    />
   )
 }

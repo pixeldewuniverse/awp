@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from 'next'
-import '@fontsource-variable/fraunces'
-import '@fontsource-variable/plus-jakarta-sans'
+import '@fontsource-variable/playfair-display'
+import '@fontsource-variable/montserrat'
 import './globals.css'
 import { site } from '@/lib/site'
 
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 }
 
 export const viewport: Viewport = {
-  themeColor: '#092118',
+  themeColor: '#112E29',
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

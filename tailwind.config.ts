@@ -1,9 +1,8 @@
 import type { Config } from 'tailwindcss'
 
 /**
- * AWP Group design tokens.
- * Brand guideline belum final — semua warna dibaca dari CSS variable di
- * app/globals.css, jadi cukup ganti nilai di sana kalau palet resmi sudah ada.
+ * AWP Group design tokens — mengikuti Brand Identity AWP Group.
+ * Nilai warna ada di CSS variable app/globals.css.
  */
 const withVar = (name: string) => `rgb(var(${name}) / <alpha-value>)`
 
@@ -12,7 +11,7 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        // Primary: hijau sawit tua
+        // Primary: Deep Forest Green (900) & Sage Green (500)
         primary: {
           50: withVar('--primary-50'),
           100: withVar('--primary-100'),
@@ -22,13 +21,14 @@ const config: Config = {
           700: withVar('--primary-700'),
           900: withVar('--primary-900'),
         },
-        // Secondary / accent: amber minyak sawit mentah
+        // Secondary: Teak Brown
         secondary: {
           100: withVar('--secondary-100'),
           300: withVar('--secondary-300'),
           500: withVar('--secondary-500'),
           600: withVar('--secondary-600'),
         },
+        sand: withVar('--sand'),
         ink: withVar('--ink'),
         muted: withVar('--muted'),
         surface: withVar('--surface'),
@@ -39,15 +39,15 @@ const config: Config = {
         danger: withVar('--danger'),
       },
       fontFamily: {
-        heading: ['"Fraunces Variable"', 'Georgia', 'serif'],
-        body: ['"Plus Jakarta Sans Variable"', 'system-ui', 'sans-serif'],
+        heading: ['"Playfair Display Variable"', 'Georgia', 'serif'],
+        body: ['"Montserrat Variable"', 'system-ui', 'sans-serif'],
       },
       borderRadius: {
-        // Korporat & industrial: sudut tegas
-        DEFAULT: '3px',
-        md: '4px',
-        lg: '6px',
-        xl: '10px',
+        // Elegan & profesional: sedikit membulat
+        DEFAULT: '4px',
+        md: '8px',
+        lg: '12px',
+        xl: '20px',
       },
       maxWidth: {
         content: '80rem',

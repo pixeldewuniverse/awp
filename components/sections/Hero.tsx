@@ -1,57 +1,54 @@
+import { Logo } from '@/components/Logo'
+import { Waves } from '@/components/Waves'
 import { ButtonLink } from '@/components/ui/Button'
 
-const highlights = [
-  { label: 'Fokus saat ini', value: 'Perdagangan HACPO' },
-  { label: 'Dalam pengembangan', value: 'PKS mini' },
-  { label: 'Basis operasi', value: 'Indonesia' },
-]
+const focus = ['Perdagangan Energi', 'Energi Hijau', 'Logistik & Layanan Energi']
 
 export function Hero() {
   return (
-    <section id="top" className="relative isolate overflow-hidden bg-primary-900 text-white">
-      {/* Motif empat pilar sebagai latar */}
-      <div aria-hidden="true" className="pointer-events-none absolute inset-y-0 right-0 -z-10 hidden w-1/2 lg:block">
-        <div className="flex h-full items-end justify-end gap-6 pr-12 opacity-[0.14]">
-          {[45, 60, 75, 92].map((h, i) => (
-            <div
-              key={h}
-              className={`w-20 rounded-t ${i === 3 ? 'bg-secondary-500 opacity-100' : 'bg-primary-300'}`}
-              style={{ height: `${h}%` }}
-            />
-          ))}
-        </div>
-      </div>
+    <section id="top" className="relative isolate overflow-hidden bg-primary-900 text-canvas">
+      <Waves className="absolute -bottom-10 left-0 -z-10 h-[70%] w-full opacity-60" />
       <div
         aria-hidden="true"
-        className="absolute inset-0 -z-20 bg-[radial-gradient(ellipse_at_20%_0%,rgb(var(--primary-600))_0%,transparent_60%)]"
+        className="absolute inset-0 -z-20 bg-[radial-gradient(ellipse_at_80%_20%,rgb(var(--primary-700))_0%,transparent_55%)]"
       />
 
-      <div className="container-x pb-20 pt-36 sm:pb-28 sm:pt-44">
-        <p className="eyebrow text-secondary-300">Perusahaan induk · Sektor kelapa sawit</p>
-        <h1 className="mt-5 max-w-3xl font-heading text-4xl font-semibold leading-[1.08] sm:text-5xl lg:text-6xl">
-          Menghubungkan hasil sawit ke <span className="text-secondary-300">rantai industri</span> yang tepat.
-        </h1>
-        <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/75">
-          AWP Group memperdagangkan High Acid CPO (HACPO) untuk kebutuhan industri, sambil membangun pabrik kelapa sawit
-          mini untuk memperkuat rantai pasok dari hulu.
-        </p>
-        <div className="mt-10 flex flex-wrap gap-3">
-          <ButtonLink href="#kontak" variant="secondary" size="lg">
-            Ajukan Penawaran
-          </ButtonLink>
-          <ButtonLink href="#komoditas" variant="light" size="lg">
-            Lihat Komoditas
-          </ButtonLink>
+      <div className="container-x grid items-center gap-12 pb-24 pt-36 sm:pb-32 sm:pt-44 lg:grid-cols-12">
+        <div className="lg:col-span-7">
+          <p className="eyebrow text-secondary-300">Diversified Holding Company</p>
+          <h1 className="mt-5 font-heading text-5xl font-semibold leading-[1.05] sm:text-6xl lg:text-7xl">
+            Building Value.
+            <br />
+            <span className="italic text-secondary-300">Shaping Tomorrow.</span>
+          </h1>
+          <p className="mt-7 max-w-xl text-base leading-relaxed text-canvas/75 sm:text-lg">
+            AWP Group membangun dan mengembangkan bisnis lintas industri, dengan fokus utama pada perdagangan energi,
+            energi hijau, serta sektor pendukung seperti logistik dan layanan energi.
+          </p>
+          <div className="mt-10 flex flex-wrap gap-3">
+            <ButtonLink href="#kontak" variant="secondary" size="lg">
+              Jalin Kemitraan
+            </ButtonLink>
+            <ButtonLink href="#bisnis" variant="light" size="lg">
+              Lini Bisnis
+            </ButtonLink>
+          </div>
+          <ul className="mt-14 flex flex-wrap gap-x-8 gap-y-3 border-t border-canvas/15 pt-6 text-sm text-canvas/70">
+            {focus.map((f) => (
+              <li key={f} className="flex items-center gap-2.5">
+                <span className="h-1.5 w-1.5 rounded-full bg-secondary-500" aria-hidden="true" />
+                {f}
+              </li>
+            ))}
+          </ul>
         </div>
 
-        <dl className="mt-16 grid max-w-3xl grid-cols-1 gap-px overflow-hidden rounded-md border border-white/10 bg-white/10 sm:grid-cols-3">
-          {highlights.map((h) => (
-            <div key={h.label} className="bg-primary-900/80 px-5 py-4">
-              <dt className="text-xs uppercase tracking-eyebrow text-white/50">{h.label}</dt>
-              <dd className="mt-1 font-heading text-lg font-semibold">{h.value}</dd>
-            </div>
-          ))}
-        </dl>
+        <div className="relative hidden justify-center lg:col-span-5 lg:flex" aria-hidden="true">
+          <div className="absolute inset-8 rounded-full bg-secondary-500/10 blur-3xl" />
+          <div className="relative flex aspect-square w-full max-w-sm items-center justify-center rounded-full border border-canvas/10 bg-canvas/[0.04] p-14">
+            <Logo variant="symbol-color" height={260} decorative className="drop-shadow-2xl" />
+          </div>
+        </div>
       </div>
     </section>
   )

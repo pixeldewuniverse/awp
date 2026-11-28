@@ -4,12 +4,12 @@ type Variant = 'primary' | 'secondary' | 'outline' | 'ghost' | 'light'
 type Size = 'sm' | 'md' | 'lg'
 
 const base =
-  'inline-flex items-center justify-center gap-2 rounded font-semibold transition-colors ' +
+  'inline-flex items-center justify-center gap-2 rounded-full font-semibold tracking-wide transition-colors ' +
   'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary-500 focus-visible:ring-offset-2 ' +
   'disabled:cursor-not-allowed disabled:opacity-50'
 
 const variants: Record<Variant, string> = {
-  primary: 'bg-primary-500 text-white hover:bg-primary-600 active:bg-primary-700',
+  primary: 'bg-primary-900 text-canvas hover:bg-primary-700 active:bg-primary-600',
   secondary: 'bg-secondary-500 text-primary-900 hover:bg-secondary-300',
   outline: 'border border-primary-500 text-primary-600 hover:bg-primary-50',
   ghost: 'text-primary-600 hover:bg-primary-50',
