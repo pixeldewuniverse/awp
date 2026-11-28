@@ -4,6 +4,7 @@
  */
 export const site = {
   name: 'AWP Group',
+  url: 'https://awpersada.com',
   tagline: 'Building Value, Shaping Tomorrow',
   description:
     'AWP Group adalah perusahaan induk terdiversifikasi yang membangun dan mengembangkan bisnis lintas industri, dengan fokus pada perdagangan energi, energi hijau, logistik, dan layanan energi.',
