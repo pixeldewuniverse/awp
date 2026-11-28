@@ -7,7 +7,7 @@ export function Footer() {
     <footer className="bg-primary-900 text-white/70">
       <div className="container-x grid gap-10 py-14 md:grid-cols-3">
         <div>
-          <Logo variant="horizontal-white-tagline" height={44} />
+          <Logo variant="horizontal-color-tagline-dark" height={64} />
           <p className="mt-5 max-w-xs text-sm leading-relaxed">Perusahaan induk terdiversifikasi di bidang perdagangan energi, energi hijau, logistik, dan layanan energi.</p>
         </div>
         <nav aria-label="Tautan footer">

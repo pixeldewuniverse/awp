@@ -3,11 +3,15 @@
 /**
  * Logo resmi AWP Group (diekstrak sebagai vektor dari "Logo AWP All").
  * Varian di /public/brand:
- *  - horizontal-white(.svg | -tagline.svg) → latar gelap
+ *  - horizontal-color-dark(.svg | -tagline-dark.svg) → logo berwarna untuk latar gelap
+ *    ("AWP" & tagline dibuat off-white agar terbaca)
+ *  - horizontal-white(.svg | -tagline.svg) → latar gelap, monokrom
  *  - horizontal-solid-tagline / horizontal-color-tagline → latar terang
  *  - symbol-color / symbol-white → simbol saja
  */
 type Variant =
+  | 'horizontal-color-dark'
+  | 'horizontal-color-tagline-dark'
   | 'horizontal-white'
   | 'horizontal-white-tagline'
   | 'horizontal-solid-tagline'
@@ -16,6 +20,8 @@ type Variant =
   | 'symbol-white'
 
 const ratio: Record<Variant, number> = {
+  'horizontal-color-dark': 449 / 131,
+  'horizontal-color-tagline-dark': 449 / 131,
   'horizontal-white': 440 / 111,
   'horizontal-white-tagline': 440 / 123,
   'horizontal-solid-tagline': 440 / 123,
