@@ -1,6 +1,5 @@
 /**
- * Konten & kontak terpusat. Nilai bertanda TODO wajib diisi data resmi AWP
- * sebelum go-live. Teks profil mengikuti Brand Identity AWP Group.
+ * Konten & kontak terpusat. Teks profil mengikuti Brand Identity AWP Group.
  */
 export const site = {
   name: 'AWP Group',
@@ -9,10 +8,11 @@ export const site = {
   description:
     'AWP Group adalah perusahaan induk terdiversifikasi yang membangun dan mengembangkan bisnis lintas industri, dengan fokus pada perdagangan energi, energi hijau, logistik, dan layanan energi.',
   contact: {
-    email: 'kontak@awpgroup.example', // TODO: ganti dengan email resmi
-    phone: '+62 800 0000 0000', // TODO: ganti dengan nomor resmi
-    whatsapp: '6280000000000', // TODO: format internasional tanpa "+"
-    address: 'Indonesia', // TODO: alamat kantor lengkap
+    email: 'info@awpersada.com',
+    phone: '+62 811 143 550',
+    whatsapp: '62811143550', // format internasional tanpa "+" untuk wa.me
+    address:
+      'MyRepublic Plaza, Jl. BSD Green Office Park (GOP 6), Sampora, Kec. Cisauk, Kabupaten Tangerang, Banten 15345',
   },
   nav: [
     { label: 'Tentang', href: '#tentang' },
