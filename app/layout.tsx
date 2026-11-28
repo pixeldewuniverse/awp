@@ -5,11 +5,15 @@ import './globals.css'
 import { site } from '@/lib/site'
 
 export const metadata: Metadata = {
+  metadataBase: new URL(site.url),
+  alternates: { canonical: '/' },
   title: { default: `${site.name} — ${site.tagline}`, template: `%s · ${site.name}` },
   description: site.description,
   openGraph: {
     title: site.name,
     description: site.description,
+    url: site.url,
+    siteName: site.name,
     locale: 'id_ID',
     type: 'website',
   },
