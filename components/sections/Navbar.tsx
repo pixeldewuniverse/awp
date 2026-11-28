@@ -27,7 +27,7 @@ export function Navbar() {
     >
       <div className="container-x flex h-16 items-center justify-between">
         <Link href="#top" aria-label="AWP Group — beranda" onClick={() => setOpen(false)}>
-          <Logo variant="horizontal-white" height={40} />
+          <Logo variant="horizontal-color-dark" height={52} />
         </Link>
 
         <nav className="hidden items-center gap-8 md:flex" aria-label="Navigasi utama">
